@@ -288,7 +288,7 @@ body.filtering .job.lit{opacity:1;box-shadow:0 0 0 4px var(--mustard),0 0 30px r
     <div class="sec-sub">Tap any position to unfold the details</div>
 
     <article class="job" id="j1" style="--c:#F0A818" data-skills="python sql saas data excel word docs pdf proof web html css js design branding present ops customer">
-      <button class="job-head" type="button"><span class="jt"><h3>Founder &amp; Owner</h3><span class="org">Dude in the Desert Studios LLC · Palm Springs, CA</span></span><span class="meta">Jan 2024 — Present</span><span class="plus">+</span></button>
+      <button class="job-head" type="button"><span class="jt"><h3>Founder &amp; Owner</h3><span class="org">Dude in the Desert Studios · Palm Springs, CA</span></span><span class="meta">Jan 2024 — Present</span><span class="plus">+</span></button>
       <div class="job-body"><div class="job-body-in">
         <span class="job-brand dark"><img src="img/logo-studios.png" alt="Dude in the Desert Studio neon logo" width="72" height="72"></span>
         <p>Creative studio run end to end, spanning fine art and technology: original works of art in painting, mixed media, watercolor, and pen and ink, alongside art sales and commissions, website design, graphic design, app development, coding, and AI scripting. Recent work includes a 159-page interactive book produced to print standard and a live Python service bridging a streaming platform to connected devices.</p>
@@ -358,6 +358,15 @@ body.filtering .job.lit{opacity:1;box-shadow:0 0 0 4px var(--mustard),0 0 30px r
         <div class="tags"></div>
       </div></div>
     </article>
+
+    <article class="job" id="j9" style="--c:#0E7C6F" data-skills="animalcare doghandling positivereinforcement customer ops">
+      <button class="job-head" type="button"><span class="jt"><h3>Dog Handler</h3><span class="org">The Loved Dog · West Los Angeles, CA</span></span><span class="meta">2010 - 2011</span><span class="plus">+</span></button>
+      <div class="job-body"><div class="job-body-in">
+        <p>Hands-on dog handler at the cage-free and kennel-free facility founded by Tamar Geller. Cared for and supervised dogs of varying sizes and temperaments in group play and boarding, using calm, body-language based handling and positive reinforcement, and kept play and rest areas clean and safe.</p>
+        <div class="tags"></div>
+      </div></div>
+    </article>
+
   </div>
 </section>
 
@@ -404,7 +413,8 @@ const SKILLS = {
   branding:"Branding", present:"Presentations", ops:"Operations", customer:"Customer Service",
   nightaudit:"Night Audit", frontdesk:"Front Desk", bartend:"Bartending",
   events:"Event Coordination", distribution:"Distribution & Logistics",
-  extraction:"Extraction & Compliance", wellness:"Wellness Services"
+  extraction:"Extraction & Compliance", wellness:"Wellness Services",
+  animalcare:"Animal Care", doghandling:"Dog Handling", positivereinforcement:"Positive Reinforcement"
 };
 /* Wellness tag lives on Tactus only; keep mapping honest if chip used */
 const cards = [...document.querySelectorAll('[data-skills]')];
